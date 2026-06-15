@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>INCLUSIVE CLASS HELPER | Pembantu Digital Guru Inklusif</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="auth-locked">
+    <section class="login-screen" id="loginScreen" aria-labelledby="loginTitle">
+      <div class="login-panel">
+        <div class="login-brand">
+          <span class="login-logo" aria-hidden="true">
+            <img src="assets/inclusive-class-helper-logo.jpeg" alt="" />
+          </span>
+          <div>
+            <p class="eyebrow">Teacher login</p>
+            <h1 id="loginTitle">INCLUSIVE CLASS HELPER</h1>
+            <p>Pembantu digital guru aliran perdana</p>
+          </div>
+        </div>
+
+        <form class="login-form" id="loginForm" autocomplete="on">
+          <label>
+            <span>Email guru</span>
+            <input id="loginEmail" type="email" autocomplete="username" placeholder="guru@sekolah.edu.my" required />
+          </label>
+          <label>
+            <span>Password</span>
+            <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Masukkan password" required />
+          </label>
+          <div class="login-actions">
+            <button class="primary-action" type="submit">Login</button>
+            <button class="secondary-action" type="button" id="demoMode">Demo Mode</button>
+          </div>
+          <p class="login-error" id="loginError" role="alert"></p>
+        </form>
+
+        <p class="login-note">
+          Platform ini menyimpan data seperti profil murid, RPI, rancangan pengajaran dan rekod perkembangan secara setempat bagi membantu guru mengurus kelas inklusif dengan lebih sistematik.
+        </p>
+      </div>
+    </section>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Ke halaman utama INCLUSIVE CLASS HELPER">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/inclusive-class-helper-logo.jpeg" alt="" />
+        </span>
+        <span>
+          <strong>INCLUSIVE CLASS HELPER</strong>
+          <small>Pembantu digital guru aliran perdana</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#home">Home</a>
+        <a href="#profile">Profil Murid</a>
+        <a href="#adaptasi">Cadangan Ubah Suai PdP</a>
+        <a href="#bahan">Bank Bahan</a>
+        <a href="#visual">Visual Aid</a>
+        <div class="nav-more" id="desktopMore">
+          <button class="nav-more-button" type="button" id="moreMenuButton" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu">
+            More
+          </button>
+          <div class="more-menu" id="moreMenu" role="menu">
+            <a href="#strategi" role="menuitem">Strategi</a>
+            <a href="#rpi" role="menuitem">RPI</a>
+            <a href="#planner" role="menuitem">Rancangan Pengajaran Inklusif</a>
+            <a href="#tracker" role="menuitem">Tracker</a>
+            <a href="#emergency" role="menuitem">Emergency</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="teacher-session" id="teacherSession" hidden>
+        <span id="teacherStatus">Mod Guru Aktif</span>
+        <button class="secondary-action session-action" type="button" id="logoutTeacher">Logout</button>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-controls="mobileNav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi telefon">
+      <a href="#home">Home</a>
+      <a href="#profile">Profil Murid</a>
+      <a href="#adaptasi">Cadangan Ubah Suai PdP</a>
+      <a href="#bahan">Bank Bahan</a>
+      <a href="#visual">Visual Aid</a>
+      <a href="#strategi">Strategi Tingkah Laku</a>
+      <a href="#rpi">RPI Ringkas</a>
+      <a href="#checklist">Checklist Inklusif</a>
+      <a href="#planner">Rancangan Pengajaran Inklusif</a>
+      <a href="#tracker">Behaviour Tracker</a>
+      <a href="#buddy">Buddy System</a>
+      <a href="#emergency">Emergency Support</a>
+      <a href="#kolaborasi">Kolaborasi Guru</a>
+    </nav>
+
+    <main>
+      <section class="hero section-band" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Inclusive classroom command centre</p>
+          <h1>INCLUSIVE CLASS HELPER</h1>
+          <p class="tagline">Bukan sekadar bank bahan. Ini pembantu digital untuk guru aliran perdana yang mengajar murid inklusif.</p>
+          <p class="hero-text">
+            Platform ini membantu guru memahami profil murid, menyesuaikan PdP, menyediakan bahan visual, merancang RPI ringkas,
+            mengurus tingkah laku dan merekod perkembangan murid dalam satu ruang praktikal.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#adaptasi">Bina ubah suai PdP</a>
+            <a class="secondary-action" href="#emergency">Buka sokongan segera</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Paparan ringkas INCLUSIVE CLASS HELPER">
+          <div class="workspace-board">
+            <div class="board-header">
+              <span>INCLUSIVE CLASS HELPER</span>
+              <strong>Hari ini</strong>
+            </div>
+            <div class="board-profile">
+              <span class="avatar-tile">AI</span>
+              <div>
+                <strong>Ali Imran</strong>
+                <small>Disleksia | Tahun 3 | Bahasa Melayu</small>
+              </div>
+            </div>
+            <div class="board-grid">
+              <article>
+                <span>Ubah Suai PdP</span>
+                <strong>6 cadangan</strong>
+              </article>
+              <article>
+                <span>Visual Aid</span>
+                <strong>8 kad sedia cetak</strong>
+              </article>
+              <article>
+                <span>RPI Ringkas</span>
+                <strong>4 minggu</strong>
+              </article>
+              <article>
+                <span>Tracker</span>
+                <strong>3 rekod</strong>
+              </article>
+            </div>
+            <div class="visual-strip" aria-label="Contoh kad visual">
+              <span>Dengar</span>
+              <span>Tulis</span>
+              <span>Rehat</span>
+              <span>Bantuan</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap overview">
+        <div class="section-heading">
+          <p class="eyebrow">Masalah yang diselesaikan</p>
+          <h2>Guru boleh merancang sokongan inklusif tanpa bermula dari kosong.</h2>
+          <p>
+            Setiap modul dibina daripada draft: profil murid, cadangan ubah suai PdP, bahan cetak, visual aid, strategi tingkah laku,
+            RPI, checklist, planner, tracker, buddy system, emergency support dan kolaborasi guru.
+          </p>
+        </div>
+        <div class="metric-grid">
+          <article><strong>12</strong><span>modul guru inklusif</span></article>
+          <article><strong>8</strong><span>kategori keperluan khas</span></article>
+          <article><strong>5</strong><span>output boleh cetak</span></article>
+          <article><strong>1</strong><span>ruang kerja statik</span></article>
+        </div>
+        <div class="module-directory" id="moduleDirectory"></div>
+      </section>
+
+      <section class="section-band profile-section" id="profile">
+        <div class="section-heading">
+          <p class="eyebrow">Profil Murid Inklusif</p>
+          <h2>Maklumat murid yang guru perlu faham sebelum merancang PdP.</h2>
+        </div>
+        <div class="two-column">
+          <form class="tool-panel form-grid" id="profileForm">
+            <label>
+              <span>Nama murid</span>
+              <input id="profileName" name="name" type="text" placeholder="Contoh: Ali Imran" />
+            </label>
+            <label>
+              <span>Tahun / kelas</span>
+              <input id="profileClass" name="className" type="text" placeholder="Contoh: Tahun 3 Bestari" />
+            </label>
+            <label>
+              <span>Kategori keperluan khas</span>
+              <select id="profileCategory" name="category"></select>
+            </label>
+            <label>
+              <span>Cara murid belajar</span>
+              <input id="profileLearning" name="learning" type="text" placeholder="Contoh: visual, contoh maujud, ulang baca" />
+            </label>
+            <label class="full-field">
+              <span>Kekuatan murid</span>
+              <textarea id="profileStrengths" name="strengths" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Cabaran murid</span>
+              <textarea id="profileChallenges" name="challenges" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Pencetus stres</span>
+              <textarea id="profileTriggers" name="triggers" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Strategi yang berkesan</span>
+              <textarea id="profileStrategies" name="strategies" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Sokongan diperlukan</span>
+              <textarea id="profileSupport" name="support" rows="3"></textarea>
+            </label>
+            <div class="form-actions full-field">
+              <button class="primary-action" type="submit">Simpan profil</button>
+              <button class="secondary-action" type="button" id="resetProfile">Kosongkan</button>
+            </div>
+          </form>
+          <article class="output-panel" id="profileSummary"></article>
+        </div>
+      </section>
+
+      <section class="section-wrap adapt-section" id="adaptasi">
+        <div class="section-heading">
+          <p class="eyebrow">Cadangan Ubah Suai PdP</p>
+          <h2>Pilih subjek, topik dan kategori murid untuk dapatkan ubah suai PdP.</h2>
+        </div>
+        <div class="two-column">
+          <form class="tool-panel form-grid" id="adaptationForm">
+            <label>
+              <span>Subjek</span>
+              <select id="adaptSubject"></select>
+            </label>
+            <label>
+              <span>Kategori murid</span>
+              <select id="adaptCategory"></select>
+            </label>
+            <label class="full-field">
+              <span>Topik PdP</span>
+              <input id="adaptTopic" type="text" value="Membaca petikan pendek" />
+            </label>
+            <button class="primary-action full-field" type="submit">Jana cadangan</button>
+          </form>
+          <article class="output-panel printable" id="adaptationOutput">
+            <p class="empty-state">Cadangan adaptasi akan dipaparkan di sini.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band materials-section" id="bahan">
+        <div class="section-heading">
+          <p class="eyebrow">Bank Lembaran Kerja Mudah</p>
+          <h2>Bahan ringkas yang boleh dipilih ikut topik dan tahap murid.</h2>
+        </div>
+        <div class="filter-row">
+          <label>
+            <span>Topik</span>
+            <select id="materialTopic"></select>
+          </label>
+          <label>
+            <span>Tahap</span>
+            <select id="materialLevel"></select>
+          </label>
+          <button class="secondary-action" type="button" data-print-section="bahan">Cetak bank bahan</button>
+        </div>
+        <div class="card-grid" id="materialGrid"></div>
+      </section>
+
+      <section class="section-wrap visual-section" id="visual">
+        <div class="section-heading">
+          <p class="eyebrow">Bank Visual Aid</p>
+          <h2>Kad visual untuk arahan, emosi, rutin dan keperluan murid.</h2>
+        </div>
+        <div class="filter-row">
+          <label>
+            <span>Kategori kad</span>
+            <select id="visualCategory"></select>
+          </label>
+          <button class="secondary-action" type="button" data-print-section="visual">Cetak visual aid</button>
+        </div>
+        <div class="visual-aid-grid printable" id="visualAidGrid"></div>
+      </section>
+
+      <section class="section-band strategy-section" id="strategi">
+        <div class="section-heading">
+          <p class="eyebrow">Strategi Kawal Tingkah Laku</p>
+          <h2>Tindakan praktikal apabila murid sukar fokus, marah, menangis atau overstimulated.</h2>
+        </div>
+        <div class="two-column">
+          <div class="tool-panel">
+            <label class="single-field">
+              <span>Pilih situasi</span>
+              <select id="behaviorSelect"></select>
+            </label>
+            <a class="secondary-action wide-action" href="#emergency">Buka emergency support</a>
+          </div>
+          <article class="output-panel" id="behaviorOutput"></article>
+        </div>
+      </section>
+
+      <section class="section-wrap rpi-section" id="rpi">
+        <div class="section-heading">
+          <p class="eyebrow">Template RPI Ringkas</p>
+          <h2>Rancangan Pendidikan Individu yang mudah diisi dan boleh dicetak.</h2>
+        </div>
+        <div class="two-column">
+          <form class="tool-panel form-grid" id="rpiForm">
+            <label>
+              <span>Nama murid</span>
+              <input id="rpiStudent" name="student" type="text" />
+            </label>
+            <label>
+              <span>Tempoh</span>
+              <input id="rpiDuration" name="duration" type="text" value="4 minggu" />
+            </label>
+            <label class="full-field">
+              <span>Tahap semasa murid</span>
+              <textarea id="rpiCurrent" name="current" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Matlamat jangka pendek</span>
+              <textarea id="rpiShortGoal" name="shortGoal" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Matlamat jangka panjang</span>
+              <textarea id="rpiLongGoal" name="longGoal" rows="3"></textarea>
+            </label>
+            <label class="full-field">
+              <span>Strategi pengajaran</span>
+              <textarea id="rpiStrategy" name="strategy" rows="3"></textarea>
+            </label>
+            <label>
+              <span>BBM</span>
+              <input id="rpiMaterials" name="materials" type="text" />
+            </label>
+            <label>
+              <span>Pentaksiran</span>
+              <input id="rpiAssessment" name="assessment" type="text" />
+            </label>
+            <label class="full-field">
+              <span>Catatan perkembangan</span>
+              <textarea id="rpiNotes" name="notes" rows="3"></textarea>
+            </label>
+            <div class="form-actions full-field">
+              <button class="primary-action" type="submit">Simpan RPI</button>
+              <button class="secondary-action" type="button" data-print-section="rpi">Cetak RPI</button>
+            </div>
+          </form>
+          <article class="output-panel printable" id="rpiPreview"></article>
+        </div>
+      </section>
+
+      <section class="section-band checklist-section" id="checklist">
+        <div class="section-heading">
+          <p class="eyebrow">Checklist Sokongan Murid Inklusif</p>
+          <h2>Semak amalan kelas mesra inklusif secara digital.</h2>
+        </div>
+        <div class="check-layout">
+          <article class="progress-panel">
+            <div class="score-ring" id="checklistRing">
+              <span id="checklistScore">0%</span>
+              <small>lengkap</small>
+            </div>
+            <button class="secondary-action" type="button" data-print-section="checklist">Cetak checklist</button>
+          </article>
+          <div class="checklist-grid printable" id="checklistGrid"></div>
+        </div>
+      </section>
+
+      <section class="section-wrap planner-section" id="planner">
+        <div class="section-heading">
+          <p class="eyebrow">Rancangan Pengajaran Inklusif</p>
+          <h2>Masukkan maklumat PdP dan jana rancangan pengajaran inklusif ringkas.</h2>
+        </div>
+        <div class="two-column">
+          <form class="tool-panel form-grid" id="plannerForm">
+            <label>
+              <span>Subjek</span>
+              <select id="plannerSubject" name="subject"></select>
+            </label>
+            <label>
+              <span>Tahun</span>
+              <input id="plannerYear" name="year" type="text" value="3" />
+            </label>
+            <label>
+              <span>Kategori murid</span>
+              <select id="plannerCategory" name="category"></select>
+            </label>
+            <label>
+              <span>Masa</span>
+              <input id="plannerTime" name="time" type="text" value="30 minit" />
+            </label>
+            <label class="full-field">
+              <span>Topik</span>
+              <input id="plannerTopic" name="topic" type="text" value="Kata Nama" />
+            </label>
+            <div class="form-actions full-field">
+              <button class="primary-action" type="submit">Jana rancangan</button>
+              <button class="secondary-action" type="button" data-print-section="planner">Cetak planner</button>
+            </div>
+          </form>
+          <article class="output-panel printable" id="plannerOutput"></article>
+        </div>
+      </section>
+
+      <section class="section-band tracker-section" id="tracker">
+        <div class="section-heading">
+          <p class="eyebrow">Behaviour Tracker / Rekod Perkembangan</p>
+          <h2>Catat tingkah laku, punca, strategi dan respon murid.</h2>
+        </div>
+        <div class="two-column tracker-layout">
+          <form class="tool-panel form-grid" id="trackerForm">
+            <label>
+              <span>Tarikh</span>
+              <input id="trackDate" name="date" type="date" />
+            </label>
+            <label>
+              <span>Tingkah laku diperhatikan</span>
+              <select id="trackBehavior" name="behavior"></select>
+            </label>
+            <label class="full-field">
+              <span>Punca kemungkinan</span>
+              <input id="trackTrigger" name="trigger" type="text" />
+            </label>
+            <label class="full-field">
+              <span>Strategi digunakan</span>
+              <input id="trackStrategy" name="strategy" type="text" />
+            </label>
+            <label>
+              <span>Respon murid</span>
+              <select id="trackResponse" name="response">
+                <option>Menenangkan</option>
+                <option>Perlu masa tambahan</option>
+                <option>Perlu tindakan susulan</option>
+              </select>
+            </label>
+            <label>
+              <span>Catatan guru</span>
+              <input id="trackNote" name="note" type="text" />
+            </label>
+            <div class="form-actions full-field">
+              <button class="primary-action" type="submit">Simpan rekod</button>
+              <button class="secondary-action" type="button" id="exportCsv">CSV</button>
+              <button class="secondary-action danger-action" type="button" id="clearRecords">Padam</button>
+            </div>
+          </form>
+          <div class="tracker-output">
+            <article class="output-panel" id="trackerChart"></article>
+            <div class="record-list printable" id="recordList"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap buddy-section" id="buddy">
+        <div class="section-heading">
+          <p class="eyebrow">Buddy System Guide</p>
+          <h2>Rakan sekelas turut membantu menjayakan pendidikan inklusif.</h2>
+        </div>
+        <div class="buddy-layout">
+          <article class="output-panel">
+            <h3>Cara menjadi rakan inklusif</h3>
+            <ul class="clean-list">
+              <li>Gunakan bahasa sopan dan ringkas.</li>
+              <li>Bantu baca arahan tanpa mengambil alih tugasan.</li>
+              <li>Ajak rakan duduk bersama, bermain dan beratur.</li>
+              <li>Beri pujian apabila rakan berjaya mencuba.</li>
+            </ul>
+          </article>
+          <div class="card-grid" id="buddyMissionGrid"></div>
+        </div>
+      </section>
+
+      <section class="section-band emergency-section" id="emergency">
+        <div class="section-heading">
+          <p class="eyebrow">Emergency Support Button</p>
+          <h2>Murid sedang meltdown, apa perlu guru buat?</h2>
+        </div>
+        <div class="emergency-layout">
+          <article class="emergency-card">
+            <span class="emergency-code">SOS</span>
+            <h3>Langkah segera</h3>
+            <p>Fokus kepada keselamatan, rangsangan rendah dan masa bertenang sebelum membuat catatan susulan.</p>
+            <div class="timer-box">
+              <strong id="calmTimer">03:00</strong>
+              <span>masa bertenang</span>
+            </div>
+            <div class="form-actions">
+              <button class="primary-action" type="button" id="startTimer">Mula 3 minit</button>
+              <button class="secondary-action" type="button" id="resetTimer">Reset</button>
+            </div>
+          </article>
+          <div class="step-list printable" id="emergencySteps"></div>
+        </div>
+      </section>
+
+      <section class="section-wrap collab-section" id="kolaborasi">
+        <div class="section-heading">
+          <p class="eyebrow">Ruang Kolaborasi Guru PPKI dan Guru Aliran Perdana</p>
+          <h2>Catatan strategi murid boleh dikongsi antara guru.</h2>
+        </div>
+        <div class="two-column">
+          <form class="tool-panel form-grid" id="collabForm">
+            <label>
+              <span>Daripada</span>
+              <input id="collabFrom" name="from" type="text" placeholder="Contoh: Guru PPKI" />
+            </label>
+            <label>
+              <span>Untuk</span>
+              <input id="collabFor" name="forWhom" type="text" placeholder="Contoh: Guru Bahasa Melayu" />
+            </label>
+            <label class="full-field">
+              <span>Catatan / cadangan adaptasi</span>
+              <textarea id="collabNote" name="note" rows="4"></textarea>
+            </label>
+            <button class="primary-action full-field" type="submit">Simpan catatan</button>
+          </form>
+          <div class="note-list printable" id="collabNotes"></div>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" type="button" id="backToTop" aria-label="Kembali ke atas">Top</button>
+    <script src="app.js"></script>
+  </body>
+</html>
